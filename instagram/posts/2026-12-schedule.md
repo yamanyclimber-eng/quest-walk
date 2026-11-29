@@ -3,7 +3,7 @@
 publish_at: 2026-11-29 18:28
 images:
   - 2026-12-schedule/1.jpg
-status: scheduled
+status: draft
 ---
 🎉クエストウォーク1周年🎉
 12月のクエストのお知らせです！
